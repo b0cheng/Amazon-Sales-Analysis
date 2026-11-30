@@ -100,8 +100,8 @@ The United States dominates order volume with approximately 14.31K orders, signi
 
 ## Business Recommendations
 Based on the analysis, the following recommendations are proposed:
-- Maintain inventory availability for high-performing categories.
-- Explore bundling and cross-selling strategies to increase AOV.
+- Maintain inventory availability for high performing categories.
+- Explore bundling and cross selling strategies to increase AOV.
 - Evaluate high-potential markets with strong customer value.
 - Monitor sales trends to support promotional and inventory planning.
 
